@@ -1,0 +1,47 @@
+{
+  "model_file": "best_facial_emotion_model.keras",
+  "classes": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "input_size": 48,
+  "channels": 1,
+  "scale": "0-1",
+  "use_clahe": false,
+  "face_margin": 0.1,
+  "temperature": 1.0467,
+  "gradcam_layer": "top_activation",
+  "architecture": "EfficientNet-B0 (ImageNet, fine-tuned at 112px)",
+  "datasets": [
+    "FER-2013 (msambare/fer2013)",
+    "Face Expression Recognition Dataset (jonathanoheix)"
+  ],
+  "train_images": 24246,
+  "val_images": 2695,
+  "test_images": 7091,
+  "val_accuracy": 0.6735,
+  "test_accuracy": 0.6614,
+  "test_accuracy_tta": 0.6654,
+  "test_macro_f1": 0.6419,
+  "per_class_recall": {
+    "angry": 0.5376,
+    "disgust": 0.6239,
+    "fear": 0.458,
+    "happy": 0.8529,
+    "neutral": 0.6531,
+    "sad": 0.6121,
+    "surprise": 0.7727
+  },
+  "candidates": {
+    "cnn": 0.6642,
+    "effnet": 0.6735
+  },
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.13.2",
+  "trained_on": "2026-11-15"
+}
